@@ -1,2 +1,1 @@
-plt.savefig('ax_smoking_status.png')
-plt.savefig('ax_glucose_level.png')
+https://colab.research.google.com/drive/1EzsD1QJXM1C5clpAXlB0YMTwMsEUZO5o#scrollTo=kTQGD52YnQSy
